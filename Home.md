@@ -24,3 +24,11 @@ From Nadya: python roll in pc-167.calit2.optiputer.net in /root/roll/ with sqlit
 
 	rpm -el opt-python-27-2.7.9-1.x86_64
 	rocks add roll python-6.2….iso clean=1
+        rocks enable roll python
+        (cd /export/rocks/install; rocks create distro)
+        yum clean all
+        rocks run roll python > add-roll-python.sh
+        bash add-roll-python.sh > add-roll-python.out 2>&1
+
+
+        
