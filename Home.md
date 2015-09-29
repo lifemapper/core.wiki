@@ -1,5 +1,6 @@
 Welcome to the core wiki!
 
+BaseRocksInstall
 
 # Notes:
 ## Fresh Rocks Install:
