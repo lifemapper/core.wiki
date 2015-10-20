@@ -1,16 +1,15 @@
 # Suggestion
-==============
 
 Add an optional post-processing step on projection computation to create the PAV for the Global PAM as well as create spatial index for the archive browser
 
 # Benefits
-==========
+
 1. We won't need a separate job for the intersection
 2. The Solr index would be updated on projection completion, so it will be more up-to-date
 3. PAV available when projection is available
 
 # Questions to answer
-=====================
+
 * Which projections will we create PAVs for?
   - All?
   - Current scenario only?
@@ -19,7 +18,7 @@ Add an optional post-processing step on projection computation to create the PAV
   - Use the input data to determine?
 
 # Workflow
-==========
+
 * A job is requested from the job server
   * If it meets the criteria, a post processing step is specified to create a PAV and spatial index information
 * Projection is computed
@@ -34,3 +33,50 @@ Add an optional post-processing step on projection computation to create the PAV
 * If a WKT file is present, add spatial information to the index document
 * The index document is posted to the Solr index
 * If a PAV file is present, write it to the file system and do whatever else we decide for Global PAM
+
+# Sample Job Request
+```
+<job>
+   <postProcessing>
+      <intersect>
+         <minPresence>25</minPresence>
+         <maxPresence>100</maxPresence>
+         <percentPresence>15</percentPresence>
+         <shapegrid>http://yeti.lifemapper.org/services/rad/shapegrids/123/shapefile
+      </intersect>
+      <spatiallyIndex>True</spatiallyIndex>
+      <post>
+         <jobServer>http://yeti.lifemapper.org/jobs</jobServer>\n
+      </post>
+   </postProcessing>
+   <processType>120</processType>
+   <jobId>4791</jobId>
+   <parentUrl>http://yeti.lifemapper.org/services/sdm/models/380</parentUrl>
+   <url>http://yeti.lifemapper.org/services/sdm/projections/1868</url>
+   <userId>DermotYeti</userId>
+   <lambdas>
+      <![CDATA[layer0, 0.0, -94.0, 376.0
+layer1, 0.0, 0.0, 3076.0
+layer10, 0.0, -538.0, 257.0
+layer11, 0.0, 55.0, 724.0
+layer12, 0.0, 112.0, 22527.0
+layer13, 0.0, -57.0, 488.0
+...
+```
+
+The section:
+```
+      <intersect>
+         <minPresence>25</minPresence>
+         <maxPresence>100</maxPresence>
+         <percentPresence>15</percentPresence>
+         <shapegrid>http://yeti.lifemapper.org/services/rad/shapegrids/123/shapefile
+      </intersect>
+```
+indicates that an intersection should be performed with those parameters
+
+Then the line:
+```
+<spatiallyIndex>True</spatiallyIndex>
+```
+tells LmCompute to create a spatial index WKT to be returned with the package
