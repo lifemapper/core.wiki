@@ -29,6 +29,9 @@
 
      lmcompute badenov.local:/tank/lmcompute/&
 
-#### Created mount point '''data''' 
+#### Created mount point **data**
+
+     mkdir /data
+     rocks run host "mkdir /data"
 
 
