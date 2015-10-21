@@ -35,6 +35,12 @@
      service autofs restart
      rocks run host compute 'service autofs restart'
 
+#### Failed! Edited /etc/exports file adding line (replaced line starting simply with /tank , no subdir)
+
+     /tank/lmcompute 192.168.201.1(rw,async,no_root_squash) 192.168.201.0/255.255.255.0(rw,async)
+
+ 
+
 ## Make sure to add to roll build anything that is not Yeti-specific
 
 
