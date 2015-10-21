@@ -19,13 +19,16 @@
      zfs create tank/lmcompute
      zfs set sharenfs=on tank/lmcompute   
 
-#### Add new mapping to /etc/auto.master
+#### Updated /etc/auto.master
 
      /share /etc/auto.share --timeout=1200
      /home  /etc/auto.home  --timeout=1200
      /data  /etc/auto.tank  --timeout=1200
 
-#### Add new file, /etc/auto.data.  This creates shared /data/lmcompute directories mapped to /tank/lmcompute/* on frontend.  In theory.
+#### Added /etc/auto.data. 
 
      lmcompute badenov.local:/tank/lmcompute/&
+
+#### Created mount point '''data''' 
+
 
