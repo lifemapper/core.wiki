@@ -34,4 +34,7 @@
      mkdir /data
      rocks run host "mkdir /data"
 
-
+#### Push /etc/auto.* to nodes and restart autofs
+ 
+     rocks sync users
+     rocks run host compute 'service autofs restart'
