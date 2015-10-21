@@ -23,7 +23,7 @@
 
      /share /etc/auto.share --timeout=1200
      /home  /etc/auto.home  --timeout=1200
-     /data  /etc/auto.tank  --timeout=1200
+     /data  /etc/auto.data  --timeout=1200
 
 #### Added /etc/auto.data. 
 
