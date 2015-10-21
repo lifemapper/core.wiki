@@ -39,7 +39,9 @@
 
      /tank/lmcompute 192.168.201.1(rw,async,no_root_squash) 192.168.201.0/255.255.255.0(rw,async)
 
- 
+#### Failed! Could this problem be related to large disk size??
+
+
 
 ## Make sure to add to roll build anything that is not Yeti-specific
 
