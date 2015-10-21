@@ -25,18 +25,14 @@
      /home  /etc/auto.home  --timeout=1200
      /data  /etc/auto.data  --timeout=1200
 
-#### Added /etc/auto.data. 
+#### Added /etc/auto.data
 
-     lmcompute badenov.local:/tank/lmcompute/&
-
-#### Created mount point **data**
-
-     mkdir /data
-     rocks run host "mkdir /data"
+     lmcompute yeti.local:/tank/lmcompute
 
 #### Push /etc/auto.* to nodes and restart autofs
  
      rocks sync users
+     service autofs restart
      rocks run host compute 'service autofs restart'
 
 ## Make sure to add to roll build anything that is not Yeti-specific
