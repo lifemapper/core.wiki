@@ -1,4 +1,4 @@
-## ZFS Setup on Yeti:
+## Procedure on Yeti:
 #### First build ZFS binary roll and install
 
      cd /opt/zfs/zfs-linux-roll-source/
@@ -38,3 +38,7 @@
  
      rocks sync users
      rocks run host compute 'service autofs restart'
+
+## Make sure to add to roll build anything that is not Yeti-specific
+
+
