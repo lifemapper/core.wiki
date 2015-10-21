@@ -25,7 +25,7 @@
      /home  /etc/auto.home  --timeout=1200
      /data  /etc/auto.tank  --timeout=1200
 
-#### Add new file, /etc/auto.data.  This creates /data/lmcompute directories mapped to /tank/lmcompute/* on frontend.  In theory.
+#### Add new file, /etc/auto.data.  This creates shared /data/lmcompute directories mapped to /tank/lmcompute/* on frontend.  In theory.
 
      lmcompute badenov.local:/tank/lmcompute/&
 
