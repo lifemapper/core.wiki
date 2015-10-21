@@ -6,8 +6,8 @@
      rocks add roll bfs-linux-*disk1.iso
      rocks enable roll zfs-linux
      (cd /export/rocks/install/; rocks create distro)
-     rocks run roll zfs-linux > add-zfs.sh (examine it for errors, etc)
-     bash add-bfs.sh 2>&1 | tee add-bfs.out  (examine output for errors)
+     rocks run roll zfs-linux > add-zfs.sh
+     bash add-bfs.sh 2>&1 | tee add-bfs.out
 
 #### Create ZFS pool from your disk
 
