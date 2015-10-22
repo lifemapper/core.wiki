@@ -35,13 +35,16 @@
      service autofs restart
      rocks run host compute 'service autofs restart'
 
-#### Failed! Edited /etc/exports file adding line (replaced line starting simply with /tank , no subdir)
+#### Edit sharenfs attribute:
 
-     /tank/lmcompute 192.168.201.1(rw,async,no_root_squash) 192.168.201.0/255.255.255.0(rw,async)
+     zfs set sharenfs=rw=@192.168.201.0/24,sec=sys tank/lmcompute
 
-#### Failed! Could this problem be related to large disk size??
+#### in /var/411 remake the maps and then force getting new files on compute nodes, plus resetart autofs
 
-
+     make clean
+     make force
+     rocks sync users
+     rocks run host compute "411get --all; service autofs restart"
 
 ## Make sure to add to roll build anything that is not Yeti-specific
 
