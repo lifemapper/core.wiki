@@ -80,3 +80,9 @@ Then the line:
 <spatiallyIndex>True</spatiallyIndex>
 ```
 tells LmCompute to create a spatial index WKT to be returned with the package
+
+
+# Strategy
+* Create a second index for spatial queries that is created as projections are completed
+* Create a non-spatial index that is created via cron job
+* When we are confident that the new index is working correctly, merge them
