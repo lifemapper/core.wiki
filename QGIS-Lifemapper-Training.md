@@ -1,10 +1,8 @@
 ## Preparation
-1. Edit the configuration file to point at the new Indonesian server
-    * open <user home>/.qgis2/python/plugins/lifemapperTools/config/config.ini
-    * change 2 lines starting with **ogc_service_url**, and **webservices_root** to:
-        * ogc_service_url = http://frontpragma.cs.ui.ac.id/ogc
-        * webservices_root = http://frontpragma.cs.ui.ac.id
-1. Open QGIS 
+1. Install QGIS 
+   * Windows/Linux install version 2.10 or 2.12
+   * OSX: install version 2.8 (QGIS has a bug in the OSX version of 2.10 and 2.12)
+1. Open QGIS
 1. Install plugin
     * Plugins (top menu) → Manage and Install Plugins …
     * Search for Lifemapper, select Lifemapper MacroEcology Range and Diversity Tools 
@@ -74,7 +72,7 @@
     * Define Input Grid:  the bounding box for the Southeast Asia data is longitude 95 to 153 and latitude -11 to 21.  One degree (the map units) is a good grid cell size.
     * Add LM species distribution models,
         * Choose the Bioclim algorithm, then a scenario, either the current (Worldclim 1.4) or a future.  
-        * Search for species by typing in a few letters, then hitting search.  Modeled-Southeast-Asian-Species has a list of projected species for this area with over 100 points.
+        * Search for species by typing in a few letters, then hitting search.  
         * Select a layer, then hit the **+** button to add it to the list
    * Fill in the parameters to determine presence or absence for a species in a grid cell.  The Bioclim models in this archive are very simple and have only values of 0, 50 and 100.  Choose 50 for the min and 100 for the max.  
 
