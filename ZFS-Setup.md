@@ -1,4 +1,4 @@
-## Procedure on Yeti:
+## Procedure on Yeti [slight differences on NotYeti]:
 #### First build ZFS binary roll and install
 
      cd /opt/zfs/zfs-linux-roll-source/
@@ -12,6 +12,7 @@
 #### Create ZFS pool from your disk
 
      zpool create -f tank /dev/sdb
+     [zpool create -f tank /dev/sdb /dev/sdc]
      zpool list
 
 #### Create volumes, slices, etc
@@ -34,6 +35,7 @@
      rocks sync users
      service autofs restart
      rocks run host compute 'service autofs restart'
+     [rocks run host vm-container 'service autofs restart']
 
 #### Edit sharenfs attribute:
 
