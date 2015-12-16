@@ -47,6 +47,7 @@
      make force
      rocks sync users
      rocks run host compute "411get --all; service autofs restart"
+     [rocks run host vm-container "411get --all; service autofs restart"]
 
 ## Make sure to add to roll build anything that is not Yeti-specific
 
