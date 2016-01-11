@@ -2,6 +2,7 @@ NotYeti-specifics
 
 From Nadya:
 > this is a command to be added to the virtual frontend:
+>
 >	ethtool -K eth0 tx off rx off 
 
 > This commands resets the checksum that is done on the NIC (defers it to kernel).
