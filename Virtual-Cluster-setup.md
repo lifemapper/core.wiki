@@ -1,5 +1,5 @@
 ## All KU-Lifemapper Virtual Clusters
-Add public key to new virtual frontend
+Add public key to new virtual frontend for key-based authentication
 
     ssh-copy-id -i ~/.ssh/id_rsa.pub root@xxx.xxx.xxx.xxx
 
