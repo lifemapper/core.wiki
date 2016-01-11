@@ -1,5 +1,9 @@
-NotYeti-specifics
+## All KU-Lifemapper Virtual Clusters
+Add public key to new virtual frontend
 
+    ssh-copy-id -i ~/.ssh/id_rsa.pub root@xxx.xxx.xxx.xxx
+
+## NotYeti-specifics
 From Nadya:
 > this is a command to be added to the virtual frontend:
 >
