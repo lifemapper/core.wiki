@@ -3,6 +3,13 @@ Add public key to new virtual frontend for key-based authentication
 
     ssh-copy-id -i ~/.ssh/id_rsa.pub root@xxx.xxx.xxx.xxx
 
+Turn off password authentication by editing the values in /etc/ssh/sshd_config, 
+then restarting the sshd service:
+
+    ChallengeResponseAuthentication no
+    PasswordAuthentication no
+    UsePAM no 
+
 ## NotYeti-specifics
 From Nadya:  This will need to be added to all virtual frontends  that are built on juno and may be on
 other  hosts that have similar NIC to juno (i.e. NotYeti)
