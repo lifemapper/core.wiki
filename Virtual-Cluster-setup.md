@@ -4,18 +4,17 @@ Add public key to new virtual frontend for key-based authentication
     ssh-copy-id -i ~/.ssh/id_rsa.pub root@xxx.xxx.xxx.xxx
 
 ## NotYeti-specifics
+From Nadya:  This will need to be added to all virtual frontends  that are built on juno and may be on
+other  hosts that have similar NIC to juno (i.e. NotYeti)
+
 Execute the following command on a new virtual frontend:
 
     ethtool -K eth0 tx off rx off 
 
-From Nadya:
-> This commands resets the checksum that is done on the NIC (defers it to kernel).
-> When checksum is done on the NIC it introduces delays in the response communication between
-> frontend and compute node and building of compute node fails.
-> 
-> After executing of  the command above i was able to build the node. 
-> To make this permanent we will ned to add this command to /etc/rc.local on the virtual fronted juno-vc1
-> 
-> This will need to be added to all virtual frontends  that are built on juno and may be on
-> other  hosts that have similar NIC to juno.
+Add to /etc/rc.local
 
+    # This commands resets the checksum that is done on the NIC (defers 
+    # it to kernel). When checksum is done on the NIC it introduces 
+    # delays in the response communication between frontend and compute 
+    # node and building of compute node fails.
+    ethtool -K eth0 tx off rx off
