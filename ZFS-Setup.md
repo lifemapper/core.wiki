@@ -39,7 +39,7 @@
 
 #### Edit sharenfs attribute:
 
-     zfs set sharenfs=rw=@<private subnet>.0/24,sec=sys tank/lmcompute
+     zfs set sharenfs=rw=@<private ip prefix>.0/24,sec=sys tank/lmcompute
 
 #### in /var/411 remake the maps and then force getting new files on compute nodes, plus resetart autofs
 
@@ -49,10 +49,12 @@
      rocks run host compute "411get --all; service autofs restart"
      [rocks run host vm-container "411get --all; service autofs restart"]
 
-#### add line to /etc/exportfs for filesystem(s) to export, then re-export manually (check with Nadya 
-about this, but /var/log/messages showed "Jan 13 14:35:50 notyeti rpc.mountd[3418]: refused mount request from 192.168.202.253 for /tank/vms (/): no export entry"
+#### add line to /etc/exportfs for filesystem(s) to export, then re-export manually 
 
-     /tank/lmcompute <private subnet>.1(rw,async,no_root_squash) <private subnet>.0/255.255.255.0(rw,async)
+Check with Nadya about this, but /var/log/messages showed "Jan 13 14:35:50 notyeti rpc.mountd[3418]: 
+refused mount request from 192.168.202.253 for /tank/vms (/): no export entry"
+
+     /tank/lmcompute <private ip prefix>.1(rw,async,no_root_squash) <private ip prefix>.0/255.255.255.0(rw,async)
      exportfs -ra
 
 ## Make sure to add to roll build anything that is not Yeti-specific
