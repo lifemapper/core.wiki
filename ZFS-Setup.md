@@ -50,8 +50,7 @@
      [rocks run host vm-container "411get --all; service autofs restart"]
 
 #### add line to /etc/exportfs for filesystem(s) to export, then re-export manually (check with Nadya 
-     about this, but /var/log/messages showed "Jan 13 14:35:50 notyeti rpc.mountd[3418]: refused mount request from 192.168.202.253 for /tank/vms (/): no export entry"
-
+about this, but /var/log/messages showed "Jan 13 14:35:50 notyeti rpc.mountd[3418]: refused mount request from 192.168.202.253 for /tank/vms (/): no export entry"
 
      /tank/lmcompute <private subnet>.1(rw,async,no_root_squash) <private subnet>.0/255.255.255.0(rw,async)
      exportfs -ra
