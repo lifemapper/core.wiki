@@ -39,7 +39,7 @@
 
 #### Edit sharenfs attribute:
 
-     zfs set sharenfs=rw=@192.168.201.0/24,sec=sys tank/lmcompute
+     zfs set sharenfs=rw=@<private ip>/24,sec=sys tank/lmcompute
 
 #### in /var/411 remake the maps and then force getting new files on compute nodes, plus resetart autofs
 
