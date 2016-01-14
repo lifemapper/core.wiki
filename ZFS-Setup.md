@@ -52,10 +52,10 @@ sharing did not work correctly without adding /etc/exportfs line and calling "ex
      rocks run host compute "411get --all; service autofs restart"
      [rocks run host vm-container "411get --all; service autofs restart"]
 
-#### add line to /etc/exportfs for filesystem(s) to export, then re-export manually 
+#### [This may be unnecessary] add line to /etc/exportfs for filesystem(s) to export, then re-export manually 
 
 Check with Nadya about this, but /var/log/messages showed "Jan 13 14:35:50 notyeti rpc.mountd[3418]: 
-refused mount request from 192.168.202.253 for /tank/vms (/): no export entry"  This may have just
+refused mount request from 192.168.202.253 for /tank/vms (/): no export entry".  This may have just
 fixed the original incomplete sharenfs setting above (w/o "no_root_squash,async
 
      /tank/lmcompute <private ip prefix>.1(rw,async,no_root_squash) <private ip prefix>.0/255.255.255.0(rw,async)
