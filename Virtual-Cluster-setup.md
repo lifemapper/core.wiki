@@ -11,7 +11,12 @@ then restarting the sshd service:
     UsePAM no 
 
 ## NotYeti-specifics
-Build VCs on NotYeti with SGE (download from default Rocks server).  SGE was (mistakenly) not installed on NotYeti.
+
+### Build VCs on NotYeti with SGE
+
+Download from default Rocks server.  SGE was (mistakenly) not installed on NotYeti.
+
+### Defer checksum from NIC to kernel  
 
 From Nadya:  This will need to be added to all virtual frontends  that are built on juno and may be on
 other  hosts that have similar NIC to juno (i.e. NotYeti)
