@@ -10,6 +10,8 @@ then restarting the sshd service:
     PasswordAuthentication no
     UsePAM no 
 
+Open up http access http://yeti.lifemapper.org/roll-documentation/base/6.2/enable-www.html
+
 ## NotYeti-specifics
 
 ### Build VCs on NotYeti with SGE
