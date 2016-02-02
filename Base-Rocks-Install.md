@@ -22,15 +22,14 @@ Install the rolls:
   * Get an updated python roll from pc-167.calit2.optiputer.net in /root/roll/ with sqlite3.so
   * Copy the iso, then remove old rpm, add roll making sure it will override existing:
 
-`rpm -el opt-python-27-2.7.9-1.x86_64
- rocks add roll python-6.2….iso clean=1	`
+> rpm -el opt-python-27-2.7.9-1.x86_64
+> rocks add roll python-6.2….iso clean=1
+> rocks enable roll python
 
-`rocks enable roll python`
+> (cd /export/rocks/install; rocks create distro)
 
-`(cd /export/rocks/install; rocks create distro)`
+> yum clean all
 
-`yum clean all`
+> rocks run roll python > add-roll-python.sh
 
-`rocks run roll python > add-roll-python.sh`
-
-`bash add-roll-python.sh > add-roll-python.out 2>&1`
+> bash add-roll-python.sh > add-roll-python.out 2>&1
