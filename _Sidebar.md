@@ -16,7 +16,7 @@
 
 # Users
   * [QGIS Lifemapper Training](QGIS-Lifemapper-Training)
-  * (Spatial Data QGIS Basics)[Spatial-Data-QGIS-Basics)
+  * [Spatial Data QGIS Basics](Spatial-Data-QGIS-Basics)
 
 
 
