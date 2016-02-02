@@ -21,7 +21,7 @@ Install the rolls:
 
 * Copy the iso, then remove old rpm, add roll making sure it will override existing:
 
-	rpm -el opt-python-27-2.7.9-1.x86_64
+>	rpm -el opt-python-27-2.7.9-1.x86_64
 	rocks add roll python-6.2….iso clean=1	
 	rocks enable roll python
 	(cd /export/rocks/install; rocks create distro)
