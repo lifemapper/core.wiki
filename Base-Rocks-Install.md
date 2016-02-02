@@ -8,11 +8,12 @@ Install the rolls:
 * hpc
 * java
 * kernel
+* kvm (on physical devel server)
 * os
 * python
-* sge (on LmCompute)
-* webserver (on LmServer)
-* zfs (on devel or beta)
+* sge (LmCompute)
+* webserver (LmServer)
+* zfs (on physical devel server)
 
 ## Update Python Roll
 
