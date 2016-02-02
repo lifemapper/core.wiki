@@ -5,7 +5,7 @@
   * [.htaccess configuration](.htaccess-configuration)
 
 # Use Lifemapper
-  * (Testing)
+  * [Testing](Testing)
 
 # Planning
   * [Data Package Boom Proposal](Data-Package-Boom-Proposal)
